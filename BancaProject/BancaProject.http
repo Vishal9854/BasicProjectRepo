@@ -1,0 +1,6 @@
+@BancaProject_HostAddress = http://localhost:5210
+
+GET {{BancaProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
